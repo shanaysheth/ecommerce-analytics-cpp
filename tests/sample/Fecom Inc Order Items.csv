@@ -1,0 +1,8 @@
+﻿Order_ID;Order_Item_ID;Product_ID;Seller_ID;Shipping_Limit_Date;Price;Freight_Value
+ord-1;1;prod-1;seller-a;2024-01-08 00:00;40.00;5.00
+ord-1;2;prod-2;seller-b;2024-01-08 00:00;60.00;5.00
+ord-2;1;prod-1;seller-a;2024-02-04 00:00;45.00;5.00
+ord-3;1;prod-3;seller-c;2024-02-13 00:00;500.00;9.00
+ord-4;1;prod-2;seller-b;2024-03-05 00:00;20.00;2.00
+ord-5;1;prod-3;seller-c;2024-03-12 00:00;10.00;1.00
+ord-5;2;prod-4;seller-a;2024-03-12 00:00;0.05;0.00

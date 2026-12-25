@@ -1,0 +1,5 @@
+﻿Product_ID;Product_Category_Name;Product_Weight_Gr;Product_Length_Cm;Product_Height_Cm;Product_Width_Cm
+prod-1;Books;100;10;2;8
+prod-2;Toys;200;20;10;10
+prod-3;Garden;900;40;30;20
+prod-4;;;;;

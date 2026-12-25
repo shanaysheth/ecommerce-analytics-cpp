@@ -1,0 +1,6 @@
+﻿Customer_Trx_ID;Subscriber_ID;Subscribe_Date;First_Order_Date;Customer_Postal_Code;Customer_City;Customer_Country;Customer_Country_Code;Age;Gender
+cust-1;sub-1;2024-01-01;2024-01-05;00001;Northport;Testland;TL;30;Female
+cust-2;sub-2;2024-01-02;2024-02-10;00002;Southbay;Testland;TL;41;Male
+cust-3;sub-3;2024-01-03;2024-03-02;00003;"Port Sample; East, Side";Examplia;EX;25;Female
+;sub-4;2024-01-04;;00004;Northport;Testland;TL;52;Male
+cust-5;sub-5;2024-01-05;2024-03-09;00005;Northport;Testland;TL;36;Male
