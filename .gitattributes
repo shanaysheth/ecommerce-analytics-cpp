@@ -1,0 +1,2 @@
+# Keep the Windows line endings in the sample files
+tests/sample/*.csv -text

@@ -1,0 +1,11 @@
+# Data files are downloaded separately; only the made-up sample is tracked
+*.csv
+!tests/sample/*.csv
+
+# Build output
+build/
+*.exe
+*.o
+fecom
+
+__pycache__/
